@@ -1,0 +1,49 @@
+{
+  "name": "leptotrials",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "test": "tsx --test functions/_lib/*.test.ts functions/api/*.test.ts tests/*.test.ts",
+    "check": "npm run test && npm run lint && npm run build",
+    "dev:cloudflare": "npm run build && wrangler pages dev dist",
+    "deploy": "npm run build && wrangler pages deploy dist --project-name lm-trials",
+    "d1:migrate:local": "wrangler d1 migrations apply leptotrials-analytics --local",
+    "d1:migrate:remote": "wrangler d1 migrations apply leptotrials-analytics --remote",
+    "preview": "vite preview",
+    "validate:trials": "tsx scripts/validate-trials.ts",
+    "export:audit-universe": "tsx scripts/export-weekly-audit.ts universe",
+    "export:expanded-candidates": "tsx scripts/export-weekly-audit.ts expanded",
+    "export:independent-candidates": "tsx scripts/export-weekly-audit.ts independent"
+  },
+  "dependencies": {
+    "gsap": "^3.14.2",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@tailwindcss/vite": "^4.2.1",
+    "@types/node": "^24.12.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.0",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.4.0",
+    "tailwindcss": "^4.2.1",
+    "tsx": "^4.23.12",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.56.1",
+    "vite": "^8.2.1",
+    "wrangler": "^4.123.0"
+  },
+  "overrides": {
+    "sharp": "0.35.5"
+  }
+}
