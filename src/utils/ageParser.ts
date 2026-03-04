@@ -4,7 +4,7 @@ export function parseAgeToYears(age: string | undefined | null): number | null {
     return null
   }
 
-  const match = age.trim().match(/^(\d+)\s*(year|month|week|day)/i)
+  const match = age.trim().match(/^(\d+(?:\.\d+)?)\s*(year|month|week|day)/i)
 
   if (!match) {
     return null
