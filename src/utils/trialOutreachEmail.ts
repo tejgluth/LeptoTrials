@@ -11,7 +11,7 @@ export function normalizeContactEmail(value: string | undefined): string | undef
   if (!value) return undefined
 
   const email = value.trim()
-  if (email.length >= 254 || !CONTACT_EMAIL_PATTERN.test(email)) return undefined
+  if (email.length > 254 || !CONTACT_EMAIL_PATTERN.test(email)) return undefined
 
   return email
 }
