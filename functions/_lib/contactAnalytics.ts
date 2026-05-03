@@ -10,7 +10,7 @@ export function isContactAction(value: unknown): value is ContactAction {
 }
 
 export function isNctId(value: unknown): value is string {
-  return typeof value === 'string' && /^NCT\d{8}$/.test(value)
+  return typeof value === 'string' && /^NCT\d{8}$/i.test(value)
 }
 
 export function tokensMatch(actual: string, expected: string): boolean {
