@@ -1,0 +1,8 @@
+# Template for any OpenAI-compatible endpoint. It has to support JSON schema output.
+model:
+  provider: openai-compatible
+  model_id: REPLACE_WITH_YOUR_MODEL_ID
+  base_url: https://YOUR_PROVIDER.example/v1
+  api_key_env: OPENAI_COMPATIBLE_API_KEY
+  reasoning_effort: null
+  send_temperature: true

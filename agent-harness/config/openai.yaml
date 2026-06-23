@@ -1,0 +1,6 @@
+# OpenAI instead of the default Gemini config.
+model:
+  provider: openai
+  model_id: gpt-6-sol
+  reasoning_effort: high
+  send_temperature: false
