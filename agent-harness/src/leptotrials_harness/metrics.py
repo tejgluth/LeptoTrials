@@ -63,7 +63,7 @@ def calculate_metrics(records: list[dict], truth: list[dict]) -> dict:
         "TN": tn,
         "FN": fn,
         "accuracy": ratio(correct, n),
-        "resolved_accuracy": ratio(tp + tn, n),
+        "resolved_accuracy": ratio(tp + tn, resolved),
         "binary_metric_scope": "PPV/NPV/recall/specificity/F1 use resolved predictions only; "
         "interpret with prediction_coverage and overall accuracy (which includes abstentions).",
         "precision": ratio(tp, tp + fp),
