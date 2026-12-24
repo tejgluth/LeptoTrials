@@ -83,6 +83,10 @@ export function buildTermUrl(params: SearchParams, pageToken?: string): string {
 }
 
 export const SUPPLEMENTAL_AUDITED_STUDY_IDS = [
+  'NCT00049036',
+  'NCT01998035',
+  'NCT03150329',
+
   'NCT01621906',
   'NCT04101357',
   'NCT00104923',

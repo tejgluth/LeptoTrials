@@ -676,6 +676,10 @@ const REGRESSIONS: RegressionCase[] = [
   },
   {
     scenario: 'other-solid-invitation',
+    mustExclude: ['NCT06705049'],
+  },
+  {
+    scenario: 'other-solid-unknown',
     mustInclude: ['NCT06705049'],
   },
 ]
@@ -1048,6 +1052,13 @@ function buildSmokeScenarios(): Scenario[] {
       params: buildParams({
         tumorType: 'OTHER_SOLID',
         statuses: ALL_STATUSES,
+      }),
+    },
+    {
+      name: 'other-solid-unknown',
+      params: buildParams({
+        tumorType: 'OTHER_SOLID',
+        statuses: ['UNKNOWN'],
       }),
     },
     {
