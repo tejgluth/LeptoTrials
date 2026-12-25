@@ -157,7 +157,7 @@ LeptoTrials is for finding studies to discuss with a doctor. It isn't medical ad
 and it doesn't decide eligibility. Trial data comes from
 [ClinicalTrials.gov](https://clinicaltrials.gov). This project isn't affiliated with it.
 
-AI coding tools were used during development.
+AI coding tools were used sparingly, only for small UI tweaks.
 
 ## License
 
