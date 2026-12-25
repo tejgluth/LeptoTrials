@@ -9,6 +9,10 @@ type ManualAuditOverride = {
 
 // Hand-reviewed decisions for trials the keyword filter gets wrong or can't decide.
 const MANUAL_AUDIT_OVERRIDES: Record<string, ManualAuditOverride> = {
+  'NCT00049036': { siteEligible: true, tumorLabels: [] },
+  'NCT01998035': { siteEligible: true, tumorLabels: [] },
+  'NCT03150329': { siteEligible: true, tumorLabels: [] },
+
   'NCT01621906': { siteEligible: true, tumorLabels: ['BREAST'] },
   'NCT04101357': { siteEligible: true, tumorLabels: ['LUNG', 'OTHER_SOLID'] },
   'NCT00002578': { siteEligible: true, tumorLabels: [] },
@@ -340,7 +344,7 @@ const MANUAL_AUDIT_OVERRIDES: Record<string, ManualAuditOverride> = {
   'NCT07098806': { siteEligible: true, tumorLabels: ['OTHER_SOLID'] },
   'NCT07134153': { siteEligible: true, tumorLabels: ['BREAST'] },
   'NCT07177950': { siteEligible: true, tumorLabels: ['BREAST'] },
-  'NCT07178938': { siteEligible: true, tumorLabels: ['BREAST'] },
+  'NCT07178938': { siteEligible: true, tumorLabels: ['LUNG', 'BREAST'] },
   'NCT07193654': { siteEligible: true, tumorLabels: ['GBM'] },
   'NCT07199413': { siteEligible: true, tumorLabels: ['OTHER_SOLID'] },
   'NCT07239102': { siteEligible: true, tumorLabels: ['LUNG'] },

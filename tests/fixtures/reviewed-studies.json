@@ -21380,5 +21380,570 @@
     }
    }
   }
- }
+ },
+  {
+    "source": "https://clinicaltrials.gov/study/NCT07178938",
+    "retrievedOn": "2026-12-24",
+    "rationale": "THERALUNG D2 explicitly enrolls stage IV SCLC with optional type II LMD; THERABREAST D1/D3 permit type II LMD. Type I LMD is excluded separately in each cohort. No other tumor cohort is an eligible LM path.",
+    "expected": {
+      "include": true,
+      "buckets": [
+        "LUNG",
+        "BREAST"
+      ],
+      "status": "NOT_YET_RECRUITING"
+    },
+    "ageCases": [
+      {
+        "age": 17,
+        "include": false
+      },
+      {
+        "age": 18,
+        "include": true
+      }
+    ],
+    "study": {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07178938",
+          "orgStudyIdInfo": {
+            "id": "MEDOPP838"
+          },
+          "secondaryIdInfos": [
+            {
+              "id": "2025-523824-39-00",
+              "type": "CTIS"
+            }
+          ],
+          "organization": {
+            "fullName": "MedSIR",
+            "class": "OTHER"
+          },
+          "briefTitle": "Platform Trial Assessing Uptake, Safety and Efficacy of Diagnostic and Theranostic Agents in Solid Tumors With Active Brain Metastases",
+          "officialTitle": "An International, Multicenter, Adaptive Platform Study With Independent Diagnostic and Therapeutic Modules to Evaluate Diagnostic and Theranostic Agents in Solid Tumors With Active Brain Metastases (the THERANOVA Study; NMN-02)",
+          "acronym": "THERANOVA"
+        },
+        "statusModule": {
+          "statusVerifiedDate": "2026-12",
+          "overallStatus": "NOT_YET_RECRUITING",
+          "expandedAccessInfo": {
+            "hasExpandedAccess": false
+          },
+          "startDateStruct": {
+            "date": "2027-03-30",
+            "type": "ESTIMATED"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2028-11-30",
+            "type": "ESTIMATED"
+          },
+          "completionDateStruct": {
+            "date": "2029-12-31",
+            "type": "ESTIMATED"
+          },
+          "studyFirstSubmitDate": "2025-09-10",
+          "studyFirstSubmitQcDate": "2025-09-10",
+          "studyFirstPostDateStruct": {
+            "date": "2025-09-17",
+            "type": "ACTUAL"
+          },
+          "lastUpdateSubmitDate": "2026-12-02",
+          "lastUpdatePostDateStruct": {
+            "date": "2026-12-09",
+            "type": "ACTUAL"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "responsibleParty": {
+            "type": "SPONSOR"
+          },
+          "leadSponsor": {
+            "name": "MedSIR",
+            "class": "OTHER"
+          },
+          "collaborators": [
+            {
+              "name": "Novartis",
+              "class": "INDUSTRY"
+            }
+          ]
+        },
+        "descriptionModule": {
+          "briefSummary": "This clinical trial will evaluate investigational approaches for patients with solid tumours and active brain metastases. Depending on the specific module in which a patient is enrolled, participants will receive either a diagnostic agent or a theranostic agent. A theranostic agent is a targeted agent that enables diagnostic imaging to identify disease characteristics and, using the same molecular target, supports or delivers targeted therapy. In the diagnostic module, the main objective is to determine the proportion of patients who demonstrate target expression in the brain lesion following a single dose of diagnostic agent. In the therapeutic module, the efficacy of the theranostic agent will be evaluated by assessing tumour response in the brain, measured as intracranial response rate.",
+          "detailedDescription": "THERANOVA is an adaptive, modular platform clinical trial framework designed to enable the prospective assessment of multiple investigational medicinal products (IMPs) in patients with solid tumors and active brain metastases.\n\nThe first three sub-cohorts to be opened in the THERANOVA study will be part of the diagnostic module and will include patients with active brain metastases: THERABREAST (D1), involving patients with human epidermal growth factor receptor 2 (HER2)-positive breast cancer, and THERALUNG (D2), involving patients with small cell lung cancer (SCLC), both using NETSPOT (\\[\u2076\u2078Ga\\]Ga-DOTATATE) to assess somatostatin receptor subtype 2 (SSTR2) expression; and THERABREAST-2 (D3), involving patients with triple-negative breast cancer (TNBC), using Locametz (\\[\u2076\u2078Ga\\]Ga-PSMA-11) to assess prostate-specific membrane antigen (PSMA) expression. During the diagnostic phase, patients will continue to receive standard-of-care (SoC) treatment, while the investigational radiotracers will be administered solely for diagnostic imaging purposes, without replacing or modifying their standard treatment.\n\nEach diagnostic sub-cohort will enroll up to 10 patients, with the primary objective of determining the proportion of patients showing target expression in at least one intracranial lesion, as assessed by positron emission tomography/computed tomography (PET/CT).\n\nThe results will be reviewed by the THERANOVA Expert Committee (TEC), a multidisciplinary committee responsible for evaluating the scientific evidence and guiding the clinical development strategy of each investigational agent. Based on the observed target expression and the overall available evidence, the TEC will determine whether further development within a subsequent therapeutic cohort is justified."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Solid Tumors",
+            "HER2-positive Breast Cancer",
+            "Triple Negative Breast Cancer (TNBC)",
+            "Small Cell Lung Cancer ( SCLC )"
+          ],
+          "keywords": [
+            "Platform trial",
+            "Active Brain Metastases",
+            "Theranostic Agents",
+            "Radioligand therapy",
+            "Radioligand imaging",
+            "[\u2076\u2078Ga]Ga-PSMA-11",
+            "Locametz",
+            "[\u2076\u2078Ga]Ga-DOTATATE",
+            "NETSPOT",
+            "Diagnostic agents"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "NON_RANDOMIZED",
+            "interventionModel": "SINGLE_GROUP",
+            "interventionModelDescription": "An international, multicenter, open-label, multicohort, platform trial",
+            "primaryPurpose": "DIAGNOSTIC",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 30,
+            "type": "ESTIMATED"
+          }
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria (THERABREAST D1)\n\nTo be eligible to participate in this trial, an individual must meet ALL the following criteria:\n\n1. Patient must be capable to understand the purpose of the study and have signed written Informed Consent Form (ICF) prior to beginning specific protocol procedures.\n2. Male or female patients \u2265 18 years of age at the time of signing ICF.\n3. Radiologically documented locally advanced unresectable or metastatic breast cancer (BC).\n4. Histologically confirmed HER2-positive (HER2\\[+\\]) breast cancer based on local testing on the most recent analyzed biopsy according to the most recent American Society of Clinical Oncology (ASCO)/College of American Pathologists (CAP) guidelines.\n5. Untreated newly diagnosed or progressing brain metastasis (BM) after prior local therapy. Any number of brain lesions is acceptable as long as all the eligibility criteria are fulfilled.\n6. At least one measurable brain lesion of \u226510 mm on T1-weighted, gadolinium-enhanced magnetic resonance imaging (MRI) according to Response Assessment in Neuro-Oncology Brain Metastases (RANO-BM) criteria.\n7. Patients may or may not have type II leptomeningeal disease (LMD) per European Association of Neuro-Oncology (EANO)- European Society for Molecular Oncology (ESMO) criteria.\n8. Stable or decreasing corticosteroid dose, or no use of corticoids, for at least 7 days prior to enrollment.\n9. Eastern Cooperative Oncology Group performance status (ECOG PS) \u2264 2.\n10. Minimum life expectancy of \u2265 6 weeks at screening.\n11. Resolution of all acute toxic effects of prior anticancer therapy to grade \u2264 1 as determined by the US National Cancer Institute (NCI)-Common Terminology Criteria for Adverse Events (CTCAE) version 5.0 (v.5.0).\n\n    Note: except for alopecia or other toxicities not considered a safety risk for the patient at investigator's discretion.\n12. Patient has adequate bone marrow, liver, and renal function within 7 days before first Study treatment dose:\n\n    I. Hematological (without platelet, red blood cell transfusion/plasma transfusion within 1 week prior to screening assessment, and/or granulocyte colony-stimulating factor support): White blood cell (WBC) count \\> 3.0 x 109/L, absolute neutrophil count (ANC) \u2265 1.5 x 109/L, platelet count \u2265 100.0 x109/L, and hemoglobin \u2265 9.0 g/dL (\u2265 5.6 mmol/L).\n\n    II. Hepatic: Serum albumin \u2265 2.5 g/dL; total bilirubin \u2264 1.5 times upper limit of normal (ULN) (\u2264 3 in patients with liver metastases or know history of Gilbert's disease); alkaline phosphatase (ALP) \u2264 2.5 times ULN (\u2264 5 in patients with liver metastases); aspartate transaminase (AST) and alanine transaminase (ALT) \u2264 3 times ULN (\u2264 5 in patients with liver metastases); international normalized ratio (INR) \\< 1.5.\n\n    III. Renal: serum creatinine \u2264 1.5 x ULN or creatinine clearance \u2265 50 mL/min/1.73 m2 based on Cockcroft-Gault glomerular filtration rate estimation for patients with creatinine levels above institutional normal.\n13. Women of childbearing potential who are sexually active with a non-sterilized male partner must have a negative serum pregnancy test within 14 days before Study treatment initiation. In addition, they must agree to use one highly effective method of birth control for the full duration of study participation.\n14. Male participants who are sexually active with a female partner of childbearing potential must be surgically sterile or using an acceptable method of contraception for the full duration of study participation.\n15. Patients must be accessible for treatment and follow-up.\n\nExclusion Criteria (THERABREAST D1)\n\nAn individual who meets ANY of the following criteria will be excluded from participation in this trial:\n\n1. Participation in another clinical trial, interventional or observational, until the Study's safety visit (participation in retrospective studies or data analysis is allowed).\n2. Patients having type I leptomeningeal disease (LMD) per European Association of Neuro-Oncology (EANO)- European Society for Molecular Oncology (ESMO) criteria.\n3. Known history of invasive malignancy and other than the malignancy of interest within 5 years prior to signing informed consent except for adequately treated basal cell or squamous cell skin cancer or in situ cervical cancer. For other cancers considered to have a low risk of recurrence, discussion with the Sponsor's Medical Monitor is required.\n4. Known allergy or hypersensitivity reaction to any investigational medicinal products (diagnostic radioligand) or their incorporated substances.\n5. Major surgical procedure or significant traumatic injury within 14 days before the first dose of study treatment or anticipation of need for major surgery within the course of the study treatment.\n6. Pregnant or breastfeeding females or patients not willing to apply highly effective contraception as defined in the \u00a8pregnancy and assessment of fertility\u00a8 section of each sub-cohort protocol.\n7. Receipt of live or attenuated vaccine within 30 days prior to the first dose of study treatment.\n8. Has active or uncontrolled infection with hepatitis B virus (HBV), or hepatitis C virus (HCV). Patients with past HBV infection or resolved HBV infection (defined as having a negative hepatitis B surface antigen \\[HBsAg\\] test and a positive hepatitis B core antibody \\[HBcAb\\] test, accompanied by a negative HBV DNA test) are eligible. Patients positive for HCV antibody are eligible only if polymerase chain reaction (PCR) is negative for HCV RNA.\n9. Has known human immunodeficiency virus (HIV) infection that is not well controlled.\n10. Other active uncontrolled infection at the time of enrollment.\n11. A history of uncontrolled seizures, central nervous system (CNS) disorders, or serious and/or unstable pre-existing psychiatric disability judged by the investigator to be clinically significant and adversely affecting compliance to study drugs or interfering with trial participant safety.\n12. Known substance abuse or any other concurrent severe and/or uncontrolled medical condition that would, in the investigator's judgment, contraindicate patient participation.\n13. Any serious medical condition or abnormality in clinical laboratory tests that, in the investigator's judgment, precludes the patient's safe participation in and completion of the study.\n14. Inability or unwillingness to comply with the requirements of the protocol in the opinion of the investigator.\n\nInclusion Criteria (THERALUNG D2)\n\nTo be eligible to participate in this trial, an individual must meet ALL the following criteria:\n\n1. Patient must be capable to understand the purpose of the study and have signed written Informed Consent Form (ICF) prior to beginning specific protocol procedures.\n2. Male or female patients \u2265 18 years of age at the time of signing ICF.\n3. Radiologically documented and histologically or cytologically confirmed stage IV metastatic small-cell lung cancer (SCLC).\n4. Newly diagnosed or progressing brain metastasis (BM) without prior local therapy. Any number of brain metastases is acceptable as long as all the eligibility criteria are fulfilled.\n5. Patients who have received no more than one prior cycle of systemic therapy are eligible.\n6. At least one measurable brain lesion of \u226510 mm on T1-weighted, gadolinium-enhanced magnetic resonance imaging (MRI) according to Response Assessment in Neuro-Oncology Brain Metastases (RANO-BM) criteria.\n7. Patients may or may not have type II leptomeningeal disease (LMD) per European Association of Neuro-Oncology (EANO)- European Society for Molecular Oncology (ESMO) criteria.\n8. Stable or decreasing corticosteroid dose, or no use of corticoids, for at least 7 days prior to enrollment.\n9. Eastern Cooperative Oncology Group performance status (ECOG PS) \u2264 2.\n10. Minimum life expectancy of \u2265 6 weeks at screening.\n11. Resolution of all acute toxic effects of prior anticancer therapy to grade \u2264 1 as determined by the US National Cancer Institute (NCI)-Common Terminology Criteria for Adverse Events (CTCAE) version 5.0 (v.5.0).\n\n    Note: except for alopecia or other toxicities not considered a safety risk for the patient at investigator's discretion.\n12. Patient has adequate bone marrow, liver, and renal function within 7 days before first Study treatment dose:\n\n    I. Hematological (without platelet, red blood cell transfusion/plasma transfusion within 1 week prior to screening assessment, and/or granulocyte colony-stimulating factor support): White blood cell (WBC) count \\> 3.0 x 109/L, absolute neutrophil count (ANC) \u2265 1.5 x 109/L, platelet count \u2265 100.0 x109/L, and hemoglobin \u2265 9.0 g/dL (\u2265 5.6 mmol/L).\n\n    II. Hepatic: Serum albumin \u2265 2.5 g/dL; total bilirubin \u2264 1.5 times upper limit of normal (ULN) (\u2264 3 in patients with liver metastases or know history of Gilbert's disease); alkaline phosphatase (ALP) \u2264 2.5 times ULN (\u2264 5 in patients with liver metastases); aspartate transaminase (AST) and alanine transaminase (ALT) \u2264 3 times ULN (\u2264 5 in patients with liver metastases); international normalized ratio (INR) \\< 1.5.\n\n    III. Renal: serum creatinine \u2264 1.5 x ULN or creatinine clearance \u2265 50 mL/min/1.73 m2 based on Cockcroft-Gault glomerular filtration rate estimation for patients with creatinine levels above institutional normal.\n13. Women of childbearing potential who are sexually active with a non-sterilized male partner must have a negative serum pregnancy test within 14 days before Study treatment initiation. In addition, they must agree to use one highly effective method of birth control for the full duration of study participation.\n14. Male participants who are sexually active with a female partner of childbearing potential must be surgically sterile or using an acceptable method of contraception for the full duration of study participation.\n15. Patients must be accessible for treatment and follow-up.\n\nExclusion Criteria (THERALUNG D2)\n\nAn individual who meets ANY of the following criteria will be excluded from participation in this trial:\n\n1. Participation in another clinical trial, interventional or observational, until the Study's safety visit (participation in retrospective studies or data analysis is allowed).\n2. Patients who have received prior local therapy to the brain.\n3. Patients having type I leptomeningeal disease (LMD) per European Association of Neuro-Oncology (EANO)- European Society for Molecular Oncology (ESMO) criteria.\n4. Known history of invasive malignancy and other than the malignancy of interest within 5 years prior to signing informed consent except for adequately treated basal cell or squamous cell skin cancer or in situ cervical cancer. For other cancers considered to have a low risk of recurrence, discussion with the Sponsor's Medical Monitor is required.\n5. Known allergy or hypersensitivity reaction to any investigational medicinal products (diagnostic radioligand) or their incorporated substances.\n6. Major surgical procedure or significant traumatic injury within 14 days before the first dose of study treatment or anticipation of need for major surgery within the course of the study treatment.\n7. Pregnant or breastfeeding females or patients not willing to apply highly effective contraception as defined in the \u00a8pregnancy and assessment of fertility\u00a8 section of each sub-cohort protocol.\n8. Receipt of live or attenuated vaccine within 30 days prior to the first dose of study treatment.\n9. Has active or uncontrolled infection with hepatitis B virus (HBV), or hepatitis C virus (HCV). Patients with past HBV infection or resolved HBV infection (defined as having a negative hepatitis B surface antigen \\[HBsAg\\] test and a positive hepatitis B core antibody \\[HBcAb\\] test, accompanied by a negative HBV DNA test) are eligible. Patients positive for HCV antibody are eligible only if polymerase chain reaction (PCR) is negative for HCV RNA.\n10. Has known human immunodeficiency virus (HIV) infection that is not well controlled.\n11. Other active uncontrolled infection at the time of enrollment.\n12. A history of uncontrolled seizures, central nervous system (CNS) disorders, or serious and/or unstable pre-existing psychiatric disability judged by the investigator to be clinically significant and adversely affecting compliance to study drugs or interfering with trial participant safety.\n13. Known substance abuse or any other concurrent severe and/or uncontrolled medical condition that would, in the investigator's judgment, contraindicate patient participation.\n14. Any serious medical condition or abnormality in clinical laboratory tests that, in the investigator's judgment, precludes the patient's safe participation in and completion of the study.\n15. Inability or unwillingness to comply with the requirements of the protocol in the opinion of the investigator.\n\nInclusion Criteria (THERABREAST-2 D3)\n\nTo be eligible to participate in this trial, an individual must meet ALL the following criteria:\n\n1. Patient must be capable to understand the purpose of the study and have signed written Informed Consent Form (ICF) prior to beginning specific protocol procedures.\n2. Male or female patients \u2265 18 years of age at the time of signing ICF.\n3. Radiologically documented locally advanced unresectable or metastatic breast cancer (BC).\n4. Histologically confirmed triple-negative breast cancer (TNBC) based on local testing on the most recently analyzed biopsy, according to local criteria.\n\n   TNBC status is defined as estrogen receptor (ER) and progesterone receptor (PgR) expression \\<10% as determined by immunohistochemistry (IHC), and human epidermal growth factor receptor 2 (HER2) negativity, defined as 0-1+ by IHC or 2+ with a negative in situ hybridization (ISH) test.\n5. Newly diagnosed or progressing brain metastasis (BM) after prior local therapy. Any number of brain metastases is acceptable as long as all the eligibility criteria are fulfilled.\n6. At least one measurable brain lesion of \u226510 mm on T1-weighted, gadolinium-enhanced magnetic resonance imaging (MRI) according to Response Assessment in Neuro-Oncology Brain Metastases (RANO-BM) criteria.\n7. Patients may or may not have type II leptomeningeal disease (LMD) per European Association of Neuro-Oncology (EANO)- European Society for Molecular Oncology (ESMO) criteria.\n8. Stable or decreasing corticosteroid dose, or no use of corticoids, for at least 7 days prior to enrollment.\n9. Eastern Cooperative Oncology Group performance status (ECOG PS) \u2264 2.\n10. Minimum life expectancy of \u2265 6 weeks at screening.\n11. Resolution of all acute toxic effects of prior anticancer therapy to grade \u2264 1 as determined by the US National Cancer Institute (NCI)-Common Terminology Criteria for Adverse Events (CTCAE) version 5.0 (v.5.0).\n\n    Note: except for alopecia or other toxicities not considered a safety risk for the patient at investigator's discretion.\n12. Patient has adequate bone marrow, liver, and renal function within 7 days before first Study treatment dose:\n\n    I. Hematological (without platelet, red blood cell transfusion/plasma transfusion within 1 week prior to screening assessment, and/or granulocyte colony-stimulating factor support): White blood cell (WBC) count \\> 3.0 x 109/L, absolute neutrophil count (ANC) \u2265 1.5 x 109/L, platelet count \u2265 100.0 x109/L, and hemoglobin \u2265 9.0 g/dL (\u2265 5.6 mmol/L).\n\n    II. Hepatic: Serum albumin \u2265 2.5 g/dL; total bilirubin \u2264 1.5 times upper limit of normal (ULN) (\u2264 3 in patients with liver metastases or know history of Gilbert's disease); alkaline phosphatase (ALP) \u2264 2.5 times ULN (\u2264 5 in patients with liver metastases); aspartate transaminase (AST) and alanine transaminase (ALT) \u2264 3 times ULN (\u2264 5 in patients with liver metastases); international normalized ratio (INR) \\< 1.5.\n\n    III. Renal: serum creatinine \u2264 1.5 x ULN or creatinine clearance \u2265 50 mL/min/1.73 m2 based on Cockcroft-Gault glomerular filtration rate estimation for patients with creatinine levels above institutional normal.\n13. Women of childbearing potential who are sexually active with a non-sterilized male partner must have a negative serum pregnancy test within 14 days before Study treatment initiation. In addition, they must agree to use one highly effective method of birth control for the full duration of study participation.\n14. Male participants who are sexually active with a female partner of childbearing potential must be surgically sterile or using an acceptable method of contraception for the full duration of study participation.\n15. Patients must be accessible for treatment and follow-up.\n\nExclusion Criteria (THERABREAST-2 D3)\n\nAn individual who meets ANY of the following criteria will be excluded from participation in this trial:\n\n1. Participation in another clinical trial, interventional or observational, until the Study's safety visit (participation in retrospective studies or data analysis is allowed).\n2. Patients having type I leptomeningeal disease (LMD) per European Association of Neuro-Oncology (EANO)- European Society for Molecular Oncology (ESMO) criteria.\n3. Known history of invasive malignancy and other than the malignancy of interest within 5 years prior to signing informed consent except for adequately treated basal cell or squamous cell skin cancer or in situ cervical cancer. For other cancers considered to have a low risk of recurrence, discussion with the Sponsor's Medical Monitor is required.\n4. Known allergy or hypersensitivity reaction to any investigational medicinal products (diagnostic radioligand) or their incorporated substances.\n5. Major surgical procedure or significant traumatic injury within 14 days before the first dose of study treatment or anticipation of need for major surgery within the course of the study treatment.\n6. Pregnant or breastfeeding females or patients not willing to apply highly effective contraception as defined in the \u00a8pregnancy and assessment of fertility\u00a8 section of each sub-cohort protocol.\n7. Receipt of live or attenuated vaccine within 30 days prior to the first dose of study treatment.\n8. Has active or uncontrolled infection with hepatitis B virus (HBV), or hepatitis C virus (HCV). Patients with past HBV infection or resolved HBV infection (defined as having a negative hepatitis B surface antigen \\[HBsAg\\] test and a positive hepatitis B core antibody \\[HBcAb\\] test, accompanied by a negative HBV DNA test) are eligible. Patients positive for HCV antibody are eligible only if polymerase chain reaction (PCR) is negative for HCV RNA.\n9. Has known human immunodeficiency virus (HIV) infection that is not well controlled.\n10. Other active uncontrolled infection at the time of enrollment.\n11. A history of uncontrolled seizures, central nervous system (CNS) disorders, or serious and/or unstable pre-existing psychiatric disability judged by the investigator to be clinically significant and adversely affecting compliance to study drugs or interfering with trial participant safety.\n12. Known substance abuse or any other concurrent severe and/or uncontrolled medical condition that would, in the investigator's judgment, contraindicate patient participation.\n13. Any serious medical condition or abnormality in clinical laboratory tests that, in the investigator's judgment, precludes the patient's safe participation in and completion of the study.\n14. Inability or unwillingness to comply with the requirements of the protocol in the opinion of the investigator.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "source": "https://clinicaltrials.gov/study/NCT00049036",
+    "retrievedOn": "2026-12-24",
+    "rationale": "HIV-associated systemic B-cell lymphoma explicitly permits lymphomatous meningitis with positive CSF cytology; parenchymal primary CNS lymphoma exclusion is distinct.",
+    "expected": {
+      "include": true,
+      "buckets": [],
+      "status": "COMPLETED"
+    },
+    "study": {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00049036",
+          "orgStudyIdInfo": {
+            "id": "NCI-2012-02926"
+          },
+          "secondaryIdInfos": [
+            {
+              "id": "NCI-2012-02926",
+              "type": "REGISTRY",
+              "domain": "CTRP (Clinical Trial Reporting Program)"
+            },
+            {
+              "id": "ECOG-AMC34"
+            },
+            {
+              "id": "CDR0000257660"
+            },
+            {
+              "id": "AMC-034",
+              "type": "OTHER",
+              "domain": "AIDS - Associated Malignancies Clinical Trials Consortium"
+            },
+            {
+              "id": "AMC-034",
+              "type": "OTHER",
+              "domain": "CTEP"
+            },
+            {
+              "id": "U01CA070019",
+              "type": "NIH",
+              "link": "https://reporter.nih.gov/quickSearch/U01CA070019"
+            }
+          ],
+          "organization": {
+            "fullName": "National Cancer Institute (NCI)",
+            "class": "NIH"
+          },
+          "briefTitle": "Combination Chemotherapy and Rituximab in Treating Patients With HIV-Associated Stage I, Stage II, Stage III, or Stage IV Non-Hodgkin's Lymphoma",
+          "officialTitle": "A Randomized Phase II Trial of EPOCH Given Either Concurrently or Sequentially With Rituximab in Patients With Intermediate- or High-Grade HIV-Associated B-cell Non-Hodgkin's Lymphoma"
+        },
+        "statusModule": {
+          "statusVerifiedDate": "2012-12",
+          "overallStatus": "COMPLETED",
+          "expandedAccessInfo": {
+            "hasExpandedAccess": false
+          },
+          "startDateStruct": {
+            "date": "2003-03"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2009-05",
+            "type": "ACTUAL"
+          },
+          "completionDateStruct": {
+            "date": "2009-05",
+            "type": "ACTUAL"
+          },
+          "studyFirstSubmitDate": "2002-11-12",
+          "studyFirstSubmitQcDate": "2003-01-26",
+          "studyFirstPostDateStruct": {
+            "date": "2003-01-27",
+            "type": "ESTIMATED"
+          },
+          "resultsFirstSubmitDate": "2011-05-23",
+          "resultsFirstSubmitQcDate": "2011-05-23",
+          "resultsFirstPostDateStruct": {
+            "date": "2011-06-22",
+            "type": "ESTIMATED"
+          },
+          "lastUpdateSubmitDate": "2014-04-28",
+          "lastUpdatePostDateStruct": {
+            "date": "2014-05-14",
+            "type": "ESTIMATED"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "responsibleParty": {
+            "type": "SPONSOR"
+          },
+          "leadSponsor": {
+            "name": "National Cancer Institute (NCI)",
+            "class": "NIH"
+          }
+        },
+        "descriptionModule": {
+          "briefSummary": "This randomized phase II trial is studying how well giving combination chemotherapy together with rituximab works in treating patients with HIV-associated stage I, stage II, stage III, or stage IV non-Hodgkin's lymphoma. Drugs used in chemotherapy work in different ways to stop cancer cells from dividing so they stop growing or die. Monoclonal antibodies such as rituximab can locate cancer cells and either kill them or deliver cancer-killing substances to them without harming normal cells. Combining chemotherapy with monoclonal antibody therapy may kill more cancer cells.",
+          "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. To determine the complete response rate after treatment with EPOCH given either concurrently or sequentially with rituximab.\n\nSECONDARY OBJECTIVES:\n\nI. To evaluate the toxicity of EPOCH given either concurrently or sequentially with rituximab.\n\nII. To evaluate the effect of EPOCH given either concurrently or sequentially with rituximab on immune function (CD4, CD8 lymphocyte count) after two cycles of EPOCH, and 1 month, 3 months, 6 months, and 12 months after the completion of EPOCH.\n\nIII. To evaluate the effect of EPOCH given either concurrently or sequentially with rituximab on HIV and EBV viral load after two cycles of EPOCH, and 1 month, 3 months, 6 months, and 12 months after the completion of EPOCH.\n\nIV. To evaluate the relationship between EBV viral load and EBV CD8 cytotoxic T cells in the peripheral blood and the presence of EBV in lymphoma tumor cells.\n\nV. To determine whether rituximab or the concurrent use of antiretroviral therapy significantly alters the steady state concentration of etoposide, doxorubicin, or vincristine during the first cycle of therapy.\n\nVI. To determine whether steady state concentration of etoposide or doxorubicin correlate with nadir neutrophil and platelet count during the first cycle of therapy.\n\nVII. To determine time to progression and overall survival in patients treated with EPOCH given either concurrently or sequentially with rituximab.\n\nOUTLINE: This is a randomized, open-label, multicenter study. Patients are stratified according to CD4 count (less than 100/mm\\^3 vs at least 100/mm\\^3), age-adjusted International Prognostic Index adverse risk factors (0 or 1 vs 2 or 3), and concurrent antiretroviral therapy (yes vs no). Patients are randomized to 1 of 2 treatment arms.\n\nARM I: Patients receive rituximab intravenously (IV) over 2-4 hours prior to each course of chemotherapy. Treatment repeats every 3 weeks for 4-6 courses. Patients who achieve a complete response after 4 courses of chemotherapy and rituximab receive additional rituximab alone weekly for 2 weeks.\n\nARM II: Patients do not receive rituximab concurrently with chemotherapy. Beginning 4 weeks after completion of chemotherapy, patients receive rituximab IV over 2-4 hours weekly for 6 weeks.\n\nPatients are followed every 3 months for 2 years, every 6 months for 3 years, and then annually thereafter."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "AIDS-related Diffuse Large Cell Lymphoma",
+            "AIDS-related Immunoblastic Large Cell Lymphoma",
+            "AIDS-related Peripheral/Systemic Lymphoma",
+            "AIDS-related Small Noncleaved Cell Lymphoma"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 106,
+            "type": "ACTUAL"
+          }
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Previously untreated histologically or cytologically documented B-cell non-Hodgkin's lymphoma; the following histologies are eligible: diffuse large B-cell lymphoma, high-grade large cell immunoblastic lymphoma, anaplastic large cell lymphoma, Burkitt's lymphoma, high-grade B-cell lymphoma, Burkitt-like (small non-cleaved lymphoma)\n* Tumors must be CD20 positive\n* Documented HIV infection: documentation may be serologic (ELISA, western blot), culture, or quantitative PCR or bDNA assays\n* Evaluable or measurable disease\n* Stage I and IE or Stage II-IV disease patients\n* ANC \\>= 1000 cells/mm\\^3\n* Platelet count \\>= 75,000/mm\\^3 unless cytopenias are secondary to lymphoma\n* All patients must be off colony stimulating factor therapy at least 24 hours prior to chemotherapy\n* Transaminase =\\< 5 times the upper limit of normal unless secondary to hepatic infiltration with lymphoma or isolated hyperbilirubinemia associated with the use of indinavir or other antiretrovirals\n* Total Bilirubin \\< 2.0 unless secondary to hepatic infiltration with lymphoma or isolated hyperbilirubinemia associated with the use of indinavir or other antiretrovirals; for bilirubin \\> 3.0 due to hepatic involvement the initial dose of doxorubicin will be decreased by 50% and the initial dose of vincristine will be omitted\n* Creatinine \\< 2.0 unless due to lymphoma\n* KPS \\>= 50 (ECOG PS 0, 1, or 2)\n* Able to give consent\n* Female patients must have a negative pregnancy test within 72 hours of entering into the study; males and females must agree to use adequate birth control if conception is possible during the study; women must avoid pregnancy and men avoid fathering children while in the study\n* Patients already receiving erythropoeitin or G-CSF are eligible\n* Patients must have a left ventricular ejection fraction that is at or above the lower institutional limits of normal, as assessed by nuclear scan or echocardiogram obtained within 12 weeks of registration\n* Lymphomatous meningitis (patients with a positive CSF cytology are eligible)\n\nExclusion Criteria:\n\n* Previous chemotherapy or radiotherapy for this lymphoma\n* Primary Central Nervous System Lymphoma (parenchymal brain or spinal cord tumor)\n* Acute active HIV-associated opportunistic infection requiring antibiotic treatment; patients with mycobacterium avium are not excluded; chronic therapy with potentially myelosuppressive agents is allowed provided that entry hematologic criteria are met\n* Concurrent malignancy (excluding in situ cervical cancer, or non-metastatic non-melanomatous skin cancer, or Kaposi's sarcoma not requiring systemic chemotherapy)\n* Previous therapy with rituximab within 12 months; patients treated with rituximab more than 12 months earlier are eligible only if it was given for indications other than the treatment of intermediate- or high-grade lymphoma (eg, low-grade lymphoma or ITP)",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "source": "https://clinicaltrials.gov/study/NCT01998035",
+    "retrievedOn": "2026-12-24",
+    "rationale": "Phase II explicitly permits CNS involvement or lymphomatous meningitis in relapsed/refractory T-cell lymphoma.",
+    "expected": {
+      "include": true,
+      "buckets": [],
+      "status": "TERMINATED"
+    },
+    "study": {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01998035",
+          "orgStudyIdInfo": {
+            "id": "AAAM3752"
+          },
+          "organization": {
+            "fullName": "Columbia University",
+            "class": "OTHER"
+          },
+          "briefTitle": "Romidepsin Plus Oral 5-Azacitidine in Relapsed/Refractory Lymphoid Malignancies",
+          "officialTitle": "Phase I/IIa Study of the Oral 5-Azacitidine in Combination With the Histone Deacetylase Inhibitor Romidepsin for the Treatment of Patients With Relapsed and Refractory Lymphoid Malignancies"
+        },
+        "statusModule": {
+          "statusVerifiedDate": "2024-08",
+          "overallStatus": "TERMINATED",
+          "whyStopped": "PI left institution",
+          "expandedAccessInfo": {
+            "hasExpandedAccess": false
+          },
+          "startDateStruct": {
+            "date": "2013-11",
+            "type": "ACTUAL"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2020-01-06",
+            "type": "ACTUAL"
+          },
+          "completionDateStruct": {
+            "date": "2020-01-06",
+            "type": "ACTUAL"
+          },
+          "studyFirstSubmitDate": "2013-11-20",
+          "studyFirstSubmitQcDate": "2013-11-25",
+          "studyFirstPostDateStruct": {
+            "date": "2013-11-28",
+            "type": "ESTIMATED"
+          },
+          "resultsFirstSubmitDate": "2023-03-10",
+          "resultsFirstSubmitQcDate": "2024-08-16",
+          "resultsFirstPostDateStruct": {
+            "date": "2024-08-22",
+            "type": "ACTUAL"
+          },
+          "dispFirstSubmitDate": "2021-01-05",
+          "dispFirstSubmitQcDate": "2021-01-05",
+          "dispFirstPostDateStruct": {
+            "date": "2021-01-08",
+            "type": "ACTUAL"
+          },
+          "lastUpdateSubmitDate": "2024-08-16",
+          "lastUpdatePostDateStruct": {
+            "date": "2024-08-22",
+            "type": "ACTUAL"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "responsibleParty": {
+            "type": "SPONSOR"
+          },
+          "leadSponsor": {
+            "name": "Columbia University",
+            "class": "OTHER"
+          },
+          "collaborators": [
+            {
+              "name": "Celgene",
+              "class": "INDUSTRY"
+            }
+          ]
+        },
+        "descriptionModule": {
+          "briefSummary": "This is an open label, phase I/IIa, 3 x 3 dose escalation study with an initial phase I followed by a disease focused phase II.\n\nThe primary objective of the phase I is to determine the maximum tolerated dose (MTD) and dose limiting toxicity (DLT) of the combinations of oral 5-azacitidine and romidepsin in patients with lymphoma. The safety and toxicity of this combination will be evaluated throughout the entire study.\n\nIf the combination of oral 5-azacitidine and romidepsin is found to be feasible and an MTD is established, the phase II part of the study will be initiated.\n\nPhase II will consist of a 2 stage design of the combination of oral 5-azacitidine and romidepsin for patients with relapsed or refractory T-cell lymphomas.",
+          "detailedDescription": "Subjects will receive oral 5-azacitidine and romidepsin, administered as follows: oral 5-azacitidine from Days 1-14 (Dose cohorts -1 to 5) or Days 1-21 (Dose cohort 6); and romidepsin administered intravenously on Days 8 (Dose cohorts 1-4) of a 28 day cycle, and Day 22 (Dose cohorts 5 and 6) of a 35 day cycle. Cohorts of 3 patients will be enrolled sequentially as outlined in the dose escalation scheme. Once the MTD is reached the Phase II part of the protocol will be initiated in patients with T-Cell Lymphoma."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Lymphoid Malignancies",
+            "Lymphoma",
+            "Hodgkin Lymphoma",
+            "Non-hodgkin Lymphoma"
+          ],
+          "keywords": [
+            "Lymphoid Malignancies",
+            "Lymphoma",
+            "Hodgkin Lymphoma",
+            "Non-hodgkin Lymphoma",
+            "Follicular Lymphoma",
+            "Diffuse Large B-Cell Lymphoma",
+            "Anaplastic Large Cell Lymphoma",
+            "Chronic Lymphocytic Leukemia",
+            "Small Lymphocytic Lymphoma",
+            "Mantle Cell Lymphoma",
+            "Marginal Zone Lymphoma",
+            "Burkitt Lymphoma",
+            "Waldenstrom Macroglobulinemia",
+            "Peripheral T-cell Lymphoma",
+            "Cutaneous T-cell Lymphoma"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "NON_RANDOMIZED",
+            "interventionModel": "SEQUENTIAL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 58,
+            "type": "ACTUAL"
+          }
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Phase I: Histologically confirmed relapsed or refractory non-Hodgkin lymphoma or Hodgkin lymphoma (WHO criteria), with no accepted curative options.\n* Phase II: Relapsed or refractory T-cell lymphoma, including patients with central nervous system (CNS) involvement or lymphomatous meningitis are allowed on study.\n* Relapsed or refractory disease following frontline chemotherapy. No upper limit for the number of prior therapies. Patients may have relapsed after prior autologous or allogeneic stem cell transplant.\n* Evaluable Disease in the Phase I, and measurable disease for the Phase II.\n* Age \\> or = 18 years.\n* Eastern Cooperative Oncology Group (ECOG) performance status \\< or = 2.\n* Patients must have adequate organ and marrow function.\n* Negative urine or serum pregnancy test for females of childbearing potential.\n* All females of childbearing potential must use an effective barrier method of contraception during the treatment period and for at least 1 month thereafter. Male subjects should use a barrier method of contraception during the treatment period and for at least 3 months thereafter.\n* Ability to understand and the willingness to sign a written informed consent document.\n\nExclusion Criteria:\n\n* Prior Therapy\n\n  * Exposure to chemotherapy or radiotherapy within 2 weeks prior to entering the study or those who have not recovered from adverse events due to agents administered more than 2 weeks earlier.\n  * Systemic steroids that have not been stabilized ( \u2265 5 days) to the equivalent of \u226410 mg/day prednisone prior to the start of the study drugs.\n  * No other concurrent investigational agents are allowed.\n* History of allergic reactions to Oral 5-azacitidine or Romidepsin.\n* Uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements.\n* Pregnant women.\n* Nursing women.\n* Active concurrent malignancy (except non-melanoma skin cancer or carcinoma in situ of the cervix). If there is a history of prior malignancy, the patient must be disease-free for \u2265 3 years.\n* Patients known to be Human Immunodeficiency Virus (HIV)-positive.\n* Patients with active hepatitis A, hepatitis B, or hepatitis C infection.\n* Concomitant use of CYP3A4 inhibitors.\n* Any known cardiac abnormalities.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "source": "https://clinicaltrials.gov/study/NCT03150329",
+    "retrievedOn": "2026-12-24",
+    "rationale": "Active CNS lymphoma including leptomeningeal involvement excluded, but explicit prior CNS lymphoma remission exception permits a historical LM path; no new/enlarging brain lesions or progressive symptoms.",
+    "expected": {
+      "include": true,
+      "buckets": [],
+      "status": "ACTIVE_NOT_RECRUITING"
+    },
+    "study": {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03150329",
+          "orgStudyIdInfo": {
+            "id": "17080"
+          },
+          "secondaryIdInfos": [
+            {
+              "id": "NCI-2017-00800",
+              "type": "REGISTRY",
+              "domain": "CTRP (Clinical Trial Reporting Program)"
+            },
+            {
+              "id": "17080",
+              "type": "OTHER",
+              "domain": "City of Hope Comprehensive Cancer Center"
+            }
+          ],
+          "organization": {
+            "fullName": "City of Hope Medical Center",
+            "class": "OTHER"
+          },
+          "briefTitle": "Pembrolizumab and Vorinostat in Patients With Relapsed or Refractory DLBCL, FCL or HL.",
+          "officialTitle": "A Phase 1 Study of Pembrolizumab Plus Vorinostat for Relapsed or Refractory Diffuse Large B-Cell Lymphoma, Follicular Lymphoma, and Hodgkin Lymphoma"
+        },
+        "statusModule": {
+          "statusVerifiedDate": "2026-10",
+          "overallStatus": "ACTIVE_NOT_RECRUITING",
+          "expandedAccessInfo": {
+            "hasExpandedAccess": false
+          },
+          "startDateStruct": {
+            "date": "2017-09-01",
+            "type": "ACTUAL"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2023-06-23",
+            "type": "ACTUAL"
+          },
+          "completionDateStruct": {
+            "date": "2027-06-02",
+            "type": "ESTIMATED"
+          },
+          "studyFirstSubmitDate": "2017-05-10",
+          "studyFirstSubmitQcDate": "2017-05-10",
+          "studyFirstPostDateStruct": {
+            "date": "2017-05-12",
+            "type": "ACTUAL"
+          },
+          "resultsFirstSubmitDate": "2023-11-29",
+          "resultsFirstSubmitQcDate": "2024-01-09",
+          "resultsFirstPostDateStruct": {
+            "date": "2024-02-01",
+            "type": "ACTUAL"
+          },
+          "lastUpdateSubmitDate": "2026-10-15",
+          "lastUpdatePostDateStruct": {
+            "date": "2026-11-03",
+            "type": "ACTUAL"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "responsibleParty": {
+            "type": "SPONSOR"
+          },
+          "leadSponsor": {
+            "name": "City of Hope Medical Center",
+            "class": "OTHER"
+          },
+          "collaborators": [
+            {
+              "name": "National Cancer Institute (NCI)",
+              "class": "NIH"
+            }
+          ]
+        },
+        "descriptionModule": {
+          "briefSummary": "This phase I trial studies the side effects and best dose of vorinostat when given together with pembrolizumab in treating patients with diffuse large B-cell lymphoma, follicular lymphoma, or Hodgkin lymphoma that has come back after a period of improvement or that does not respond to treatment. Immunotherapy with monoclonal antibodies, such as pembrolizumab, may help the body's immune system attack the cancer and may interfere with the ability of cancer cells to grow and spread. Vorinostat may stop the growth of cancer cells by blocking some of the enzymes needed for cell growth. Giving vorinostat and pembrolizumab together may work better than pembrolizumab alone in treating patients with diffuse large B-cell lymphoma, follicular lymphoma, or Hodgkin lymphoma.",
+          "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. To assess the safety and tolerability of vorinostat plus pembrolizumab therapy by evaluation of toxicities including: type, frequency, severity, attribution, time course and duration.\n\nII. To determine the maximum tolerated dose (MTD) and the recommended phase II dose (RP2D) of vorinostat when given in combination with pembrolizumab.\n\nSECONDARY OBJECTIVE:\n\nI. To obtain preliminary estimates of the anti-tumor activity of pembrolizumab plus vorinostat therapy by assessing the overall response rate (ORR), complete response (CR) rate, duration of response (DOR), overall survival (OS) and progression-free survival (PFS).\n\nEXPLORATORY OBJECTIVES:\n\nI. Evaluate responses and disease progression according to the Lymphoma Response to Immunomodulatory Therapy Criteria (LYRIC).\n\nII. Explore genomic biomarkers of response and resistance to pembrolizumab plus vorinostat therapy in patients with diffuse large B-cell lymphoma (DLBCL), follicular lymphoma (FL), or Hodgkin lymphoma (HL).\n\nIII. Explore immunologic biomarkers of response and resistance to pembrolizumab plus vorinostat therapy in patients with DLBCL, FL, or HL.\n\nIV. Explore the value of circulating deoxyribonucleic acid (DNA) (ctDNA) as a biomarker of response to pembrolizumab plus vorinostat therapy.\n\nOUTLINE: This is a dose-escalation study of vorinostat.\n\nPatients receive vorinostat orally (PO) twice daily (BID) on days 1-5 and 8-12 and pembrolizumab intravenously (IV) over 30 minutes on day 1. Cycles repeat every 21 days for 24 months in the absence of disease progression or unacceptable toxicity.\n\nAfter completion of study treatment, patients are followed up at 30 days, and then every 12 weeks."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Grade 3b Follicular Lymphoma",
+            "Recurrent B-Cell Lymphoma, Unclassifiable, With Features Intermediate Between DLBCL and Classic HL",
+            "Recurrent Classic Hodgkin Lymphoma",
+            "Recurrent Diffuse Large B-Cell Lymphoma",
+            "Recurrent Follicular Lymphoma",
+            "Recurrent Grade 1 Follicular Lymphoma",
+            "Recurrent Grade 2 Follicular Lymphoma",
+            "Recurrent Grade 3a Follicular Lymphoma",
+            "Recurrent Primary Mediastinal (Thymic) Large B-Cell Cell Lymphoma",
+            "Recurrent Transformed Non-Hodgkin Lymphoma",
+            "Refractory B-Cell Lymphoma, Unclassifiable, With Features Intermediate Between DLBCL and Classic HL",
+            "Refractory Classic Hodgkin Lymphoma",
+            "Refractory Diffuse Large B-Cell Lymphoma",
+            "Refractory Follicular Lymphoma",
+            "Refractory Primary Mediastinal (Thymic) Large B-Cell Cell Lymphoma",
+            "Refractory Transformed Non-Hodgkin Lymphoma"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "designInfo": {
+            "allocation": "NON_RANDOMIZED",
+            "interventionModel": "SEQUENTIAL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 52,
+            "type": "ACTUAL"
+          }
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Have a histologically confirmed diagnosis of follicular lymphoma, diffuse large B-cell lymphoma, or classical Hodgkin lymphoma according to the World Health Organization (WHO) classification, with hematopathology review at the participating institution\n\n  * FL: grade 1, 2, 3A, or 3B are eligible\n  * DBLCL: transformed indolent lymphomas (TIL), primary mediastinal large B-cell lymphoma (PMBCL), and aggressive B-cell lymphoma unclassified (BCL-U) are eligible\n  * HL: all classical HL subtypes are eligible except for nodular lymphocyte predominant Hodgkin lymphoma, which is excluded\n* Patients with HL or DLBCL must refuse or not be candidates for curative autologous stem cell transplantation\n* Have relapsed or refractory disease after at least 1 prior regimen, including:\n\n  * Recurrence of disease after a documented complete response (CR)\n  * Progression of disease after a partial response (PR) to the prior regimen\n  * Partial response (PR), stable disease (SD) or progressive disease (PD) at the completion of the prior treatment regimen; if a patient has PR to prior regimen without PD, there must be biopsy-proven residual disease that is measurable\n* Documented informed consent of the participant or legally authorized representative\n* Have measurable disease by computed tomography (CT) or positron emission tomography (PET) scan, with one or more sites of disease \\>= 1.5 cm in longest dimension\n* Be willing to provide tissue from a newly obtained core or excisional biopsy of a tumor lesion prior to starting study therapy or from archival tissue of a biopsy that was performed after the most recent systemic therapy\n* Have a performance status of 0 or 1 on the Eastern Cooperative Oncology Group (ECOG) performance scale\n* Absolute neutrophil count (ANC) \\>= 1,000/mcL (within 14 days of treatment initiation)\n* Platelets \\>= 75,000/mcL (within 14 days of treatment initiation)\n* Hemoglobin \\>= 8 g/dL without transfusion or erythropoietin (EPO) dependency (within 7 days of assessment (within 14 days of treatment initiation)\n* Serum creatinine =\\< 1.5 x upper limit of normal (ULN) OR measured or calculated creatinine clearance (glomerular filtration rate \\[GFR\\] can also be used in place of creatinine or creatinine clearance (CrCl) \\>= 60 mL/min for subject with creatinine levels \\> 1.5 x institutional ULN (within 14 days of treatment initiation)\n* Serum total bilirubin =\\< 1.5 x ULN or =\\< 3 x ULN if patient has Gilberts disease OR direct bilirubin =\\< ULN for subjects with total bilirubin levels \\> 1.5 ULN (within 14 days of treatment initiation)\n* Aspartate aminotransferase (AST) serum glutamic-oxaloacetic transaminase (SGOT) and alanine aminotransferase (ALT) serum glutamate pyruvate transaminase (SGPT) =\\< 2.5 x ULN OR =\\< 5 x ULN for subjects with liver involvement by lymphoma as the etiology of transaminase elevation (within 14 days of treatment initiation)\n* Albumin \\>= 2.5 mg/dL (within 14 days of treatment initiation)\n* International normalized ratio (INR) or prothrombin time (PT) =\\< 1.5 x ULN unless subject is receiving anticoagulant therapy as long as PT or partial thromboplastin time (PTT) is within therapeutic range of intended use of anticoagulants (within 14 days of treatment initiation)\n* Activated partial thromboplastin time (aPTT) =\\< 1.5 x ULN unless subject is receiving anticoagulant therapy as long as PT or PTT is within therapeutic range of intended use of anticoagulants (within 14 days of treatment initiation)\n* Female subject of childbearing potential should have a negative urine or serum pregnancy within 72 hours prior to receiving the first dose of study medication; if the urine test is positive or cannot be confirmed as negative, a serum pregnancy test will be required\n* Female subjects of childbearing potential must be willing to use an adequate method of contraception for the course of the study through 120 days after the last dose of study medication; Note: abstinence is acceptable if this is the usual lifestyle and preferred contraception for the subject\n* Male subjects of childbearing potential must agree to use an adequate method of contraception starting with the first dose of study therapy through 120 days after the last dose of study therapy; Note: abstinence is acceptable if this is the usual lifestyle and preferred contraception for the subject\n\nExclusion Criteria:\n\n* Is currently participating and receiving study therapy or has participated in a study of an investigational agent and received study therapy or used an investigational device within 3 weeks of the first dose of treatment\n* Has a diagnosis of immunodeficiency or is receiving systemic steroid therapy or any other form of immunosuppressive therapy within 7 days prior to the first dose of trial treatment\n* Has received a prior allogeneic hematopoietic stem cell transplant within the past 5 years, requires immunosuppression, or has evidence of active graft-versus-host-disease\n* Has received prior autologous hematopoietic stem cell transplant within the last 60 days\n* Has a known history of active TB (Bacillus tuberculosis)\n* Severe hypersensitivity to pembrolizumab or any of its excipients\n* Has had a prior anti-cancer monoclonal antibody (mAb) within 3 weeks prior to study day 1 or who has not recovered (i.e., =\\< grade 1 or at baseline) from adverse events due to agents administered more than 3 weeks earlier; if a patient has progressive or stable disease to prior regimen, rituximab is allowed up to 2 weeks prior to the initiation of study therapy\n* Has had prior chemotherapy, targeted small molecule therapy, or radiation therapy within 2 weeks prior to study day 1 or who has not recovered (i.e., =\\< grade 1 or at baseline) from adverse events due to a previously administered agent; Note: subjects with =\\< grade 2 neuropathy are an exception to this criterion and may qualify for the study; Note: if subject received major surgery, they must have recovered adequately from the toxicity and/or complications from the intervention prior to starting therapy\n* Has taken valproic acid, or another histone deacetylase inhibitor, within 2 weeks prior to study day 1\n* Has a known additional malignancy that is progressing or requires active treatment; exceptions include basal cell carcinoma of the skin or squamous cell carcinoma of the skin that has undergone potentially curative therapy or in situ cervical cancer\n* Has known active central nervous system (CNS) involvement by lymphoma, including leptomeningeal involvement; subjects with prior CNS involvement by lymphoma must have remission of the CNS component of the lymphoma; these subjects must have a baseline magnetic resonance imaging (MRI) during screening without evidence of new or enlarging brain lesions and must not have any new or progressive neurologic symptoms\n* Has active autoimmune disease that has required systemic treatment in the past 2 years (i.e. with use of disease modifying agents, corticosteroids or immunosuppressive drugs); replacement therapy (e.g., thyroxine, insulin, or physiologic corticosteroid replacement therapy for adrenal or pituitary insufficiency, etc.) is not considered a form of systemic treatment; a history of hemolytic anemia associated with the lymphoma does not exclude a patient from the study\n* Has a history of (non-infectious) pneumonitis that required steroids or current pneumonitis\n* Has an active infection requiring systemic therapy\n* Has a QT interval corrected for heart rate (QTc) \\> 470 ms using the Fridericia formula; if the screening electrocardiogram (ECG) has a QTc \\> 470ms, the mean QTc of 3 electrocardiograms (ECGs) can be utilized, but must be \\< 470 ms\n* Is unable to swallow capsules, has a partial or small bowel obstruction, or has a gastrointestinal condition resulting in a malabsorptive syndrome (e.g. small bowel resection with malabsorption)\n* Has a history or current evidence of any condition, therapy, or laboratory abnormality that might confound the results of the trial, interfere with the subject's participation for the full duration of the trial, or is not in the best interest of the subject to participate, in the opinion of the treating investigator\n* Has known psychiatric or substance abuse disorders that would interfere with cooperation with the requirements of the trial\n* Is pregnant or breastfeeding, or expecting to conceive or father children within the projected duration of the trial, starting with the pre-screening or screening visit through 120 days after the last dose of trial treatment\n* Has a known history of human immunodeficiency virus (HIV) (HIV 1/2 antibodies)\n* Has known active hepatitis B (e.g., hepatitis B surface antigen \\[HBsAg\\] reactive) or hepatitis C (e.g., hepatitis C virus \\[HCV\\] ribonucleic acid \\[RNA\\] \\[qualitative\\] is detected)\n* Has received a live vaccine within 30 days of planned start of study therapy; Note: seasonal influenza vaccines for injection are generally inactivated flu vaccines and are allowed; however intranasal influenza vaccines (e.g., Flu-Mist) are live attenuated vaccines, and are not allowed",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        }
+      }
+    }
+  }
 ]
